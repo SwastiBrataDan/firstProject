@@ -1,3 +1,7 @@
 def add (a,b):
-    return a+b
-print(2,4)
+    print(2,4)
+    return a + b
+
+def sub (a,b):
+    print(2,4)
+    return a - b
