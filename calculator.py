@@ -7,4 +7,5 @@ def sub (a,b):
     return a - b
 
 print(add(3,4))
+print(3,6)
 print(sub(3,4))
